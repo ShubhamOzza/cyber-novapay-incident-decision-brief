@@ -36,3 +36,10 @@ Mistakes along the way, before anything was published:
 - A sentence said every line of Appendix C recomputes. The table rows do, but two sentences around the table (C05 and
   C22) do not, so the sentence now says "every row of the Appendix C table".
 - The tornado and Monte Carlo figures had labels on top of the title and the bars; they were moved.
+
+## Dollar amounts no longer read as math
+
+Jupyter and GitHub's notebook viewer read two dollar amounts in the same paragraph as the two ends of a formula,
+so the words between them came out in math italics with the spaces gone. `tools/make_notebook.py` now writes each
+amount with an escaped sign (`\$`), leaving code and any paragraph with real math alone. Only the markdown text
+changed; the code cells and their outputs are the ones already executed, and `--check` still passes.
