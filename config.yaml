@@ -1,0 +1,67 @@
+# Settings for re-checking my NovaPay cyber incident decision brief. Committed before reports/results.json existed.
+
+check:
+  # A number in the brief matches when the recomputed value is within half a unit of its last written digit.
+  rounding_rule: half_last_digit
+  # Outside half a unit but within this relative gap the claim is "imprecise"; beyond it the claim "differs".
+  imprecise_rel: 0.05
+  epsilon: 1.0e-9
+
+verdicts:
+  order: [matches, imprecise, differs, contradicted, unverified]
+
+parts:
+  packet: "Does the case packet agree with itself (scenario text against the exhibits)?"
+  brief: "Do the numbers and times in my brief recompute from the exhibits?"
+
+claims:
+  # Pre-registered expectations, judged in reports/results.json.
+  h1: "At least 90% of the numeric claims in my brief match the exhibits within half a unit of their last digit."
+  h2: "Every time interval my brief states (seconds, minutes, hours, days) agrees with the exhibit timestamps."
+  h3: "Recomputed from the brief's own inputs, Option D has the lower expected loss (14.75 versus 3.88, $M)."
+  h4: "With every input drawn from the ranges below, Option D is cheaper than Option A in at least 90% of draws."
+  h5: "No single input, moved alone from its 5th to its 95th percentile, makes Option A cheaper than Option D."
+  h6: "A PEM-encoded RSA-3072 private key is between 2.3 and 2.6 KB, so it fits in any one of the 48 sessions."
+
+decision:
+  # Point values are the ones in Appendix C of the brief. They are judgments, not data.
+  horizon_months: 14
+  take_rate: 0.0025
+  partner_banks: 17
+  banks_lost: 2
+  p_key_left: 0.60
+  p_used_a: 0.40          # chance a stolen key or secret is used within the certificate's life, Option A
+  p_used_d: 0.05          # chance it is used before the 72-hour rotation finishes, Option D
+  forged_share_of_bank_day: 0.5
+  p_banks_leave_a: 0.25
+  p_banks_leave_d: 0.05
+  destructive_loss_musd: 5.0
+  p_destructive_a: 0.10
+  p_destructive_d: 0.02
+  cutover_low_musd: 0.2
+  cutover_high_musd: 1.5
+  rekey_musd: 0.3
+
+monte_carlo:
+  draws: 100000
+  seed: 2026
+  # Each probability is Beta with the point value as its mean and this concentration (alpha + beta).
+  # 10 is wide on purpose: a 25% point value gives a 90% interval of about 7% to 49%.
+  beta_concentration: 10
+  # Each loss size is triangular: low = point x low_mult, mode = point, high = point x high_mult.
+  loss_low_mult: 0.5
+  loss_high_mult: 2.0
+  # Cutover cost is uniform on [cutover_low, cutover_high]; re-keying is triangular(0.15, 0.3, 0.6).
+  rekey_low_musd: 0.15
+  rekey_high_musd: 0.6
+
+sensitivity:
+  low_pct: 5
+  high_pct: 95
+
+keysize:
+  bits: 3072
+  public_exponent: 65537
+  samples: 20
+  low_kb: 2.3
+  high_kb: 2.6
