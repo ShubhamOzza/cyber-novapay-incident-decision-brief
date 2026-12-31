@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Did my NovaPay incident brief get its numbers right?</title>
+<meta name="description" content="A re-check of my cyber incident decision brief for a fictional payment processor: every number recomputed from the evidence packet, and the contain-and-cut-over decision stress-tested.">
+<!-- Generated from docs/index.template.html by tools/render.py. Every number comes from reports/results.json. -->
+<style>
+  :root { --ink: #191919; --ink2: #666666; --accent: #1d5fb0; --deep: #0f2f57; --card: #f3f6fa; --line: #dde3ea; --bg: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e8ecf0; --ink2: #a8b2bd; --accent: #7fb2ee; --card: #18212b; --line: #2a3644; --bg: #0f151c; }
+    figure img { background: #fff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color: var(--ink); background: var(--bg); }
+  h1, h2, h3 { font-family: Cambria, Georgia, serif; line-height: 1.2; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header.hero { background: #0f2f57; color: #fff; padding: 64px 0 48px; }
+  .hero h1 { font-size: clamp(32px, 5vw, 50px); margin: 0 0 12px; }
+  .hero p.lead { font-size: 20px; color: #e3ecf7; max-width: 780px; margin: 0 0 26px; }
+  .hero .meta { color: #a9c4e6; font-size: 15px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 24px; }
+  .btn { display: inline-block; padding: 11px 18px; border-radius: 8px; font-weight: 600; text-decoration: none; font-size: 15px; }
+  .btn.primary { background: #f47230; color: #191919; }
+  .btn.ghost { border: 1.5px solid #a9c4e6; color: #fff; }
+  nav.toc { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+  nav.toc .wrap { display: flex; gap: 22px; overflow-x: auto; padding: 12px 24px; font-size: 15px; white-space: nowrap; }
+  nav.toc a { text-decoration: none; color: var(--ink2); }
+  section { padding: 48px 0 8px; }
+  section h2 { font-size: 30px; margin: 0 0 8px; }
+  p.sub { color: var(--ink2); max-width: 800px; margin-top: 0; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin: 24px 0; }
+  .stat { background: var(--card); border-radius: 12px; padding: 20px; }
+  .stat .n { font-family: Cambria, Georgia, serif; font-size: 40px; font-weight: 700; color: var(--accent); line-height: 1.1; }
+  .stat .l { font-weight: 700; }
+  .stat .s { color: var(--ink2); font-size: 15px; }
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; }
+  th { text-align: left; background: #0f2f57; color: #fff; padding: 9px 11px; font-weight: 600; }
+  td { padding: 9px 11px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .scroll { overflow-x: auto; }
+  figure { margin: 24px 0; }
+  figure img { width: 100%; border-radius: 10px; border: 1px solid var(--line); display: block; }
+  figcaption { color: var(--ink2); font-size: 14px; margin-top: 8px; }
+  .note { background: var(--card); border-left: 4px solid #f47230; border-radius: 8px; padding: 16px 20px; margin: 24px 0; }
+  code { font-size: 15px; }
+  footer { margin-top: 56px; padding: 28px 0 44px; border-top: 1px solid var(--line); color: var(--ink2); font-size: 14px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>How much of Tornado Cash's April 2022 surge was the Ronin exploiter?</h1>
+<header class="hero">
+  <div class="wrap">
+    <h1>Did my NovaPay incident brief get its numbers right, and does its call survive when the guesses move?</h1>
+    <p class="lead">Every number and time in my cyber incident decision brief recomputed from the case's 16 exhibits, the
+      case packet checked against itself, and the contain-and-cut-over recommendation stress-tested.</p>
+    <div class="btns">
+      <a class="btn primary" href="#results">See the results</a>
+      <a class="btn ghost" href="https://github.com/ShubhamOzza/cyber-novapay-incident-decision-brief">Code on GitHub</a>
+    </div>
+    <p class="meta">Cybersecurity, UT Dallas, Fall 2026. Rebuilt after submission.</p>
+  </div>
+</header>
+<nav class="toc"><div class="wrap">
+  <a href="#results">Results</a><a href="#packet">The packet</a><a href="#decision">The decision</a>
+  <a href="#sensitivity">Sensitivity</a><a href="#claims">Claims</a>
+</div></nav>
+<main class="wrap">
+<section id="results">
+  <h2>Results</h2>
+  <div class="stats">
+    <div class="stat"><div class="n">46 / 50</div><div class="l">numbers in my brief recompute</div><div class="s">the misses do not change the decision</div></div>
+    <div class="stat"><div class="n">8 / 11</div><div class="l">packet cross-checks fail</div><div class="s">SOC summary vs raw logs</div></div>
+    <div class="stat"><div class="n">96%</div><div class="l">of draws favour Option D</div><div class="s">100,000 Monte Carlo draws</div></div>
+    <div class="stat"><div class="n">83%</div><div class="l">of the gap is partner-bank risk</div><div class="s">the judgment the call rests on</div></div>
+  </div>
+  <div class="scroll"><table><thead><tr><th>Part</th><th>Matches</th><th>Imprecise</th><th>Differs</th><th>Contradicted</th><th>Unverified</th><th>Claims</th></tr></thead><tbody><tr><td>Does the case packet agree with itself (scenario text against the exhibits)?</td><td>3</td><td>1</td><td>5</td><td>2</td><td>0</td><td>11</td></tr><tr><td>Do the numbers and times in my brief recompute from the exhibits?</td><td>46</td><td>2</td><td>2</td><td>0</td><td>0</td><td>50</td></tr></tbody></table></div>
+  <p class="sub">Every claim that did not match, from the packet (P) and from my brief (B, C):</p>
+  <div class="scroll"><table><thead><tr><th>ID</th><th>Claim</th><th>Verdict</th><th>What the check shows</th></tr></thead><tbody><tr><td>P02</td><td>8-hour exposure</td><td>imprecise</td><td>141.67 ($M). The table multiplies the rounded hourly rate (17.7 x 8). A third of a day is 141.67.</td></tr><tr><td>P04</td><td>Length of the beaconing</td><td>differs</td><td>11.86 (hours from the first EDR connection to 91.214.67.44 to 9:03 a.m.). Ex. 7 says the server had not talked to 91.214.67.44 in the prior 90 days, so no earlier contact exists to fill the gap.</td></tr><tr><td>P05</td><td>Patch age</td><td>differs</td><td>12 (days from release to the Monday briefing). Counting to Sunday 18 October, the day of the update, gives 11.</td></tr><tr><td>P07</td><td>Was the key accessed?</td><td>contradicted</td><td>&quot;Audit logging confirms that the private-key file was read.&quot; (Ex. 10). Copying is still unknown; access is not.</td></tr><tr><td>P08</td><td>First outbound connection, SOC time vs EDR time</td><td>differs</td><td>34.6 (minutes the SOC time lags the EDR record). A zero gap is what one event in two logs should show; SOC times are to the minute.</td></tr><tr><td>P09</td><td>Privileged process, SOC time vs EDR time</td><td>differs</td><td>119.9 (minutes the SOC time lags the EDR record). The two lags differ, so one clock offset cannot explain both.</td></tr><tr><td>P10</td><td>Who touched the key at 5:02?</td><td>contradicted</td><td>&quot;PROCESS=/tmp/.cache-sync USER=root ACTION=READ FILE=/opt/novapay/certs/bank_partner_auth.key&quot; (Ex. 10). The service account&#x27;s access is in Ex. 12 at about 4:18 a.m.; the 5:02 read was the implant running as root.</td></tr><tr><td>P11</td><td>When was the unusual process found?</td><td>differs</td><td>25 (minutes between the EDR alert (Ex. 1) and the time in Event 4). 9:03 is the SEV-1 escalation in Ex. 1; the EDR alert came at 8:38.</td></tr><tr><td>B03</td><td>Patch age</td><td>differs</td><td>12 (days to the Monday briefing). Copied from the scenario text (P05); 11 holds only if counted to Sunday.</td></tr><tr><td>B18</td><td>8-hour exposure</td><td>imprecise</td><td>141.67 ($M). Copied from Ex. 16 (P02).</td></tr><tr><td>C05</td><td>Fees from two banks a year</td><td>imprecise</td><td>45.62 ($M). The table then uses $45M, not $45.6M, in the bank rows.</td></tr><tr><td>C22</td><td>Break-even chance of losing two banks</td><td>differs</td><td>6.57 (%). 25% x 0.263 is 6.6%, which rounds to 7%.</td></tr></tbody></table></div>
+</section>
+<section id="packet">
+  <h2>The packet against itself</h2>
+  <figure><img src="figures/fig1_timeline.png" alt="SOC summary times against raw log times"><figcaption>Dashed lines join one event in a raw log to the SOC summary's line for it.</figcaption></figure>
+</section>
+<section id="decision">
+  <h2>The decision, rebuilt</h2>
+  <p class="sub">Appendix C of the brief, recomputed from its inputs without rounding. The brief said $14.75M for Option A and $3.875M for Option D.</p>
+  <figure><img src="figures/fig2_expected_loss.png" alt="Expected loss by driver for Options A and D"></figure>
+  <div class="scroll"><table><thead><tr><th>Driver</th><th>Option A, $M</th><th>Option D, $M</th></tr></thead><tbody><tr><td>forged</td><td>3.0</td><td>0.375</td></tr><tr><td>banks</td><td>11.406</td><td>2.281</td></tr><tr><td>outage</td><td>0.5</td><td>0.1</td></tr><tr><td>cutover</td><td>0.0</td><td>1.15</td></tr><tr><td>total</td><td>14.906</td><td>3.906</td></tr></tbody></table></div>
+  <div class="scroll"><table><thead><tr><th>Input</th><th>Point value</th><th>Value where A = D</th><th>Reachable?</th></tr></thead><tbody><tr><td>chance the key left NovaPay</td><td>0.6</td><td>-1.9143</td><td>no</td></tr><tr><td>chance a stolen key is used, A</td><td>0.4</td><td>-1.0667</td><td>no</td></tr><tr><td>chance it is used before rotation, D</td><td>0.05</td><td>1.5167</td><td>no</td></tr><tr><td>chance two banks leave, A</td><td>0.25</td><td>0.0089</td><td>yes</td></tr><tr><td>chance two banks leave, D</td><td>0.05</td><td>0.2911</td><td>yes</td></tr><tr><td>chance of a destructive outage, A</td><td>0.1</td><td>-2.1</td><td>no</td></tr><tr><td>chance of a destructive outage, D</td><td>0.02</td><td>2.22</td><td>no</td></tr><tr><td>loss from forged instructions</td><td>12.5</td><td>-39.881</td><td>no</td></tr><tr><td>fees lost with two banks</td><td>45.625</td><td>-9.375</td><td>no</td></tr><tr><td>loss from a destructive outage</td><td>5.0</td><td>-132.5</td><td>no</td></tr><tr><td>cutover cost</td><td>0.85</td><td>11.85</td><td>yes</td></tr><tr><td>re-keying cost</td><td>0.3</td><td>11.3</td><td>yes</td></tr></tbody></table></div>
+</section>
+<section id="sensitivity">
+  <h2>Sensitivity</h2>
+  <figure><img src="figures/fig3_one_way.png" alt="One-way sensitivity of the saving from Option D"></figure>
+  <figure><img src="figures/fig4_monte_carlo.png" alt="Monte Carlo distribution of the saving from Option D"></figure>
+</section>
+<section id="claims"><h2>Claims registered before any check</h2><div class="scroll"><table><thead><tr><th>Claim</th><th>What I registered</th><th>Result</th><th>Holds?</th></tr></thead><tbody><tr><td>h1</td><td>At least 90% of the numeric claims in my brief match the exhibits within half a unit of their last digit.</td><td>46 of 50 numeric claims match (92.0%)</td><td>yes</td></tr><tr><td>h2</td><td>Every time interval my brief states (seconds, minutes, hours, days) agrees with the exhibit timestamps.</td><td>10 of 11 intervals match; B03 does not</td><td>no</td></tr><tr><td>h3</td><td>Recomputed from the brief&#x27;s own inputs, Option D has the lower expected loss (14.75 versus 3.88, $M).</td><td>as written 14.750 vs 3.875; unrounded 14.906 vs 3.906</td><td>yes</td></tr><tr><td>h4</td><td>With every input drawn from the ranges below, Option D is cheaper than Option A in at least 90% of draws.</td><td>D cheaper in 96.1% of draws</td><td>yes</td></tr><tr><td>h5</td><td>No single input, moved alone from its 5th to its 95th percentile, makes Option A cheaper than Option D.</td><td>no input flips the decision</td><td>yes</td></tr><tr><td>h6</td><td>A PEM-encoded RSA-3072 private key is between 2.3 and 2.6 KB, so it fits in any one of the 48 sessions.</td><td>PKCS#8 2.484 kB, PKCS#1 2.456 kB</td><td>yes</td></tr></tbody></table></div></section>
+</main>
+<footer><div class="wrap">Shubham Oza. Every number on this page is rendered from reports/results.json.</div></footer>
+</body>
+</html>

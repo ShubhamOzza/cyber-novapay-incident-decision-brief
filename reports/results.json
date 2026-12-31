@@ -1,0 +1,1969 @@
+{
+ "verdicts": {
+  "P01": "matches",
+  "P02": "imprecise",
+  "P03": "matches",
+  "P04": "differs",
+  "P05": "differs",
+  "P06": "matches",
+  "P07": "contradicted",
+  "P08": "differs",
+  "P09": "differs",
+  "P10": "contradicted",
+  "P11": "differs",
+  "B01": "matches",
+  "B02": "matches",
+  "B03": "differs",
+  "B04": "matches",
+  "B05": "matches",
+  "B06": "matches",
+  "B07": "matches",
+  "B08": "matches",
+  "B09": "matches",
+  "B10": "matches",
+  "B11": "matches",
+  "B12": "matches",
+  "B13": "matches",
+  "B14": "matches",
+  "B15": "matches",
+  "B16": "matches",
+  "B17": "matches",
+  "B18": "imprecise",
+  "B19": "matches",
+  "B20": "matches",
+  "B21": "matches",
+  "B22": "matches",
+  "B23": "matches",
+  "B24": "matches",
+  "B25": "matches",
+  "B26": "matches",
+  "B27": "matches",
+  "C01": "matches",
+  "C02": "matches",
+  "C03": "matches",
+  "C04": "matches",
+  "C05": "imprecise",
+  "C06": "matches",
+  "C07": "matches",
+  "C08": "matches",
+  "C09": "matches",
+  "C10": "matches",
+  "C11": "matches",
+  "C12": "matches",
+  "C13": "matches",
+  "C14": "matches",
+  "C15": "matches",
+  "C16": "matches",
+  "C17": "matches",
+  "C18": "matches",
+  "C19": "matches",
+  "C20": "matches",
+  "C21": "matches",
+  "C22": "differs",
+  "C23": "matches"
+ },
+ "claims": {
+  "P01": {
+   "part": "packet",
+   "kind": "number",
+   "value": 17.708333333333332,
+   "deck_value": 17.7,
+   "verdict": "matches"
+  },
+  "P02": {
+   "part": "packet",
+   "kind": "number",
+   "value": 141.66666666666666,
+   "deck_value": 141.6,
+   "verdict": "imprecise"
+  },
+  "P03": {
+   "part": "packet",
+   "kind": "number",
+   "value": 4.171,
+   "deck_value": 4.2,
+   "verdict": "matches"
+  },
+  "P04": {
+   "part": "packet",
+   "kind": "number",
+   "value": 11.86,
+   "deck_value": 36.0,
+   "verdict": "differs"
+  },
+  "P05": {
+   "part": "packet",
+   "kind": "number",
+   "value": 12.0,
+   "deck_value": 11.0,
+   "verdict": "differs"
+  },
+  "P06": {
+   "part": "packet",
+   "kind": "number",
+   "value": 13.93429158110883,
+   "deck_value": 14.0,
+   "verdict": "matches"
+  },
+  "P07": {
+   "part": "packet",
+   "kind": "text",
+   "verdict": "contradicted"
+  },
+  "P08": {
+   "part": "packet",
+   "kind": "number",
+   "value": 34.6,
+   "deck_value": 0.0,
+   "verdict": "differs"
+  },
+  "P09": {
+   "part": "packet",
+   "kind": "number",
+   "value": 119.9,
+   "deck_value": 0.0,
+   "verdict": "differs"
+  },
+  "P10": {
+   "part": "packet",
+   "kind": "text",
+   "verdict": "contradicted"
+  },
+  "P11": {
+   "part": "packet",
+   "kind": "number",
+   "value": 25.0,
+   "deck_value": 0.0,
+   "verdict": "differs"
+  },
+  "B01": {
+   "part": "brief",
+   "kind": "number",
+   "value": 14.0,
+   "deck_value": 14.0,
+   "verdict": "matches"
+  },
+  "B02": {
+   "part": "brief",
+   "kind": "number",
+   "value": 16.0,
+   "deck_value": 16.0,
+   "verdict": "matches"
+  },
+  "B03": {
+   "part": "brief",
+   "kind": "number",
+   "value": 12.0,
+   "deck_value": 11.0,
+   "verdict": "differs"
+  },
+  "B04": {
+   "part": "brief",
+   "kind": "number",
+   "value": 18.0,
+   "deck_value": 18.0,
+   "verdict": "matches"
+  },
+  "B05": {
+   "part": "brief",
+   "kind": "number",
+   "value": 4.171,
+   "deck_value": 4.2,
+   "verdict": "matches"
+  },
+  "B06": {
+   "part": "brief",
+   "kind": "number",
+   "value": 0.441,
+   "deck_value": 0.44,
+   "verdict": "matches"
+  },
+  "B07": {
+   "part": "brief",
+   "kind": "number",
+   "value": 0.00669478476266988,
+   "deck_value": 0.007,
+   "verdict": "matches"
+  },
+  "B08": {
+   "part": "brief",
+   "kind": "number",
+   "value": 34.6,
+   "deck_value": 35.0,
+   "verdict": "matches"
+  },
+  "B09": {
+   "part": "brief",
+   "kind": "number",
+   "value": 1.9983333333333333,
+   "deck_value": 2.0,
+   "verdict": "matches"
+  },
+  "B10": {
+   "part": "brief",
+   "kind": "number",
+   "value": 11.86,
+   "deck_value": 12.0,
+   "verdict": "matches"
+  },
+  "B11": {
+   "part": "brief",
+   "kind": "number",
+   "value": 11.445,
+   "deck_value": 11.0,
+   "verdict": "matches"
+  },
+  "B12": {
+   "part": "brief",
+   "kind": "number",
+   "value": 21.0,
+   "deck_value": 21.0,
+   "verdict": "matches"
+  },
+  "B13": {
+   "part": "brief",
+   "kind": "at_least",
+   "value": 2.3833333333333333,
+   "deck_value": 2.0,
+   "verdict": "matches"
+  },
+  "B14": {
+   "part": "brief",
+   "kind": "number",
+   "value": 13.93429158110883,
+   "deck_value": 14.0,
+   "verdict": "matches"
+  },
+  "B15": {
+   "part": "brief",
+   "kind": "keysize",
+   "value": 2.4842,
+   "deck_value": 2.5,
+   "verdict": "matches"
+  },
+  "B16": {
+   "part": "brief",
+   "kind": "number",
+   "value": 17.708333333333332,
+   "deck_value": 17.7,
+   "verdict": "matches"
+  },
+  "B17": {
+   "part": "brief",
+   "kind": "number",
+   "value": 70.83333333333333,
+   "deck_value": 70.8,
+   "verdict": "matches"
+  },
+  "B18": {
+   "part": "brief",
+   "kind": "number",
+   "value": 141.66666666666666,
+   "deck_value": 141.6,
+   "verdict": "imprecise"
+  },
+  "B19": {
+   "part": "brief",
+   "kind": "number",
+   "value": 4.166666666666667,
+   "deck_value": 4.2,
+   "verdict": "matches"
+  },
+  "B20": {
+   "part": "brief",
+   "kind": "number",
+   "value": 16.666666666666668,
+   "deck_value": 16.7,
+   "verdict": "matches"
+  },
+  "B21": {
+   "part": "brief",
+   "kind": "number",
+   "value": 33.333333333333336,
+   "deck_value": 33.3,
+   "verdict": "matches"
+  },
+  "B22": {
+   "part": "brief",
+   "kind": "number",
+   "value": 44.270833333333336,
+   "deck_value": 44.0,
+   "verdict": "matches"
+  },
+  "B23": {
+   "part": "brief",
+   "kind": "number",
+   "value": 177.08333333333334,
+   "deck_value": 177.0,
+   "verdict": "matches"
+  },
+  "B24": {
+   "part": "brief",
+   "kind": "number",
+   "value": 354.1666666666667,
+   "deck_value": 354.0,
+   "verdict": "matches"
+  },
+  "B25": {
+   "part": "brief",
+   "kind": "number",
+   "value": 1.0625,
+   "deck_value": 1.06,
+   "verdict": "matches"
+  },
+  "B26": {
+   "part": "brief",
+   "kind": "number",
+   "value": 35.416666666666664,
+   "deck_value": 35.4,
+   "verdict": "matches"
+  },
+  "B27": {
+   "part": "brief",
+   "kind": "source",
+   "value": 6.08,
+   "deck_value": 6.08,
+   "verdict": "matches"
+  },
+  "C01": {
+   "part": "brief",
+   "kind": "number",
+   "value": 25.0,
+   "deck_value": 25.0,
+   "verdict": "matches"
+  },
+  "C02": {
+   "part": "brief",
+   "kind": "number",
+   "value": 12.5,
+   "deck_value": 12.5,
+   "verdict": "matches"
+  },
+  "C03": {
+   "part": "brief",
+   "kind": "number",
+   "value": 22.8125,
+   "deck_value": 22.8,
+   "verdict": "matches"
+  },
+  "C04": {
+   "part": "brief",
+   "kind": "number",
+   "value": 387.8125,
+   "deck_value": 388.0,
+   "verdict": "matches"
+  },
+  "C05": {
+   "part": "brief",
+   "kind": "number",
+   "value": 45.625,
+   "deck_value": 45.0,
+   "verdict": "imprecise"
+  },
+  "C06": {
+   "part": "brief",
+   "kind": "number",
+   "value": 5.0625,
+   "deck_value": 5.0,
+   "verdict": "matches"
+  },
+  "C07": {
+   "part": "brief",
+   "kind": "number",
+   "value": 1.15,
+   "deck_value": 1.15,
+   "verdict": "matches"
+  },
+  "C08": {
+   "part": "brief",
+   "kind": "number",
+   "value": 24.0,
+   "deck_value": 24.0,
+   "verdict": "matches"
+  },
+  "C09": {
+   "part": "brief",
+   "kind": "number",
+   "value": 3.0,
+   "deck_value": 3.0,
+   "verdict": "matches"
+  },
+  "C10": {
+   "part": "brief",
+   "kind": "number",
+   "value": 3.0,
+   "deck_value": 3.0,
+   "verdict": "matches"
+  },
+  "C11": {
+   "part": "brief",
+   "kind": "number",
+   "value": 0.375,
+   "deck_value": 0.38,
+   "verdict": "matches"
+  },
+  "C12": {
+   "part": "brief",
+   "kind": "number",
+   "value": 11.25,
+   "deck_value": 11.25,
+   "verdict": "matches"
+  },
+  "C13": {
+   "part": "brief",
+   "kind": "number",
+   "value": 2.25,
+   "deck_value": 2.25,
+   "verdict": "matches"
+  },
+  "C14": {
+   "part": "brief",
+   "kind": "number",
+   "value": 0.5,
+   "deck_value": 0.5,
+   "verdict": "matches"
+  },
+  "C15": {
+   "part": "brief",
+   "kind": "number",
+   "value": 0.1,
+   "deck_value": 0.1,
+   "verdict": "matches"
+  },
+  "C16": {
+   "part": "brief",
+   "kind": "number",
+   "value": 14.75,
+   "deck_value": 14.75,
+   "verdict": "matches"
+  },
+  "C17": {
+   "part": "brief",
+   "kind": "number",
+   "value": 3.875,
+   "deck_value": 3.88,
+   "verdict": "matches"
+  },
+  "C18": {
+   "part": "brief",
+   "kind": "number",
+   "value": 14.75,
+   "deck_value": 14.8,
+   "verdict": "matches"
+  },
+  "C19": {
+   "part": "brief",
+   "kind": "number",
+   "value": 3.875,
+   "deck_value": 3.9,
+   "verdict": "matches"
+  },
+  "C20": {
+   "part": "brief",
+   "kind": "number",
+   "value": 10.875,
+   "deck_value": 10.9,
+   "verdict": "matches"
+  },
+  "C21": {
+   "part": "brief",
+   "kind": "number",
+   "value": 0.2627118644067797,
+   "deck_value": 0.26,
+   "verdict": "matches"
+  },
+  "C22": {
+   "part": "brief",
+   "kind": "number",
+   "value": 6.567796610169491,
+   "deck_value": 6.0,
+   "verdict": "differs"
+  },
+  "C23": {
+   "part": "brief",
+   "kind": "number",
+   "value": 6.305084745762712,
+   "deck_value": 6.0,
+   "verdict": "matches"
+  }
+ },
+ "counts": {
+  "packet": {
+   "matches": 3,
+   "imprecise": 1,
+   "differs": 5,
+   "contradicted": 2,
+   "unverified": 0,
+   "total": 11
+  },
+  "brief": {
+   "matches": 46,
+   "imprecise": 2,
+   "differs": 2,
+   "contradicted": 0,
+   "unverified": 0,
+   "total": 50
+  },
+  "all": {
+   "matches": 49,
+   "imprecise": 3,
+   "differs": 7,
+   "contradicted": 2,
+   "unverified": 0,
+   "total": 61
+  }
+ },
+ "evidence": {
+  "n": 38,
+  "found": 38,
+  "packet_present": true
+ },
+ "keysize": {
+  "pkcs8_kb": 2.4842,
+  "pkcs1_kb": 2.4558,
+  "pkcs8_kib": 2.4259765625,
+  "samples": 20,
+  "pkcs8_min": 2484,
+  "pkcs8_max": 2488,
+  "session_mb": 77.70833333333333
+ },
+ "decision": {
+  "a": 14.90625,
+  "d": 3.90625,
+  "saving": 11.0,
+  "a_as_written": 14.75,
+  "d_as_written": 3.875,
+  "saving_as_written": 10.875,
+  "a_scale": 0.2620545073375262,
+  "a_scale_as_written": 0.2627118644067797,
+  "banks_loss": 45.625,
+  "forged_loss": 12.5,
+  "banks_line_a": 11.40625,
+  "banks_a_beats_all_d": true,
+  "share_banks_in_gap": 0.8295454545454546
+ },
+ "break_even": {
+  "p_key_left": {
+   "point": 0.6,
+   "break_even": -1.9142857142857144,
+   "feasible": false
+  },
+  "p_used_a": {
+   "point": 0.4,
+   "break_even": -1.0666666666666667,
+   "feasible": false
+  },
+  "p_used_d": {
+   "point": 0.05,
+   "break_even": 1.5166666666666666,
+   "feasible": false
+  },
+  "p_banks_leave_a": {
+   "point": 0.25,
+   "break_even": 0.008904109589041096,
+   "feasible": true
+  },
+  "p_banks_leave_d": {
+   "point": 0.05,
+   "break_even": 0.2910958904109589,
+   "feasible": true
+  },
+  "p_destructive_a": {
+   "point": 0.1,
+   "break_even": -2.1,
+   "feasible": false
+  },
+  "p_destructive_d": {
+   "point": 0.02,
+   "break_even": 2.2199999999999998,
+   "feasible": false
+  },
+  "forged_loss": {
+   "point": 12.5,
+   "break_even": -39.880952380952216,
+   "feasible": false
+  },
+  "banks_loss": {
+   "point": 45.625,
+   "break_even": -9.374999999999991,
+   "feasible": false
+  },
+  "destructive_loss_musd": {
+   "point": 5.0,
+   "break_even": -132.4999999999999,
+   "feasible": false
+  },
+  "cutover": {
+   "point": 0.85,
+   "break_even": 11.85,
+   "feasible": true
+  },
+  "rekey_musd": {
+   "point": 0.3,
+   "break_even": 11.3,
+   "feasible": true
+  }
+ },
+ "monte_carlo": {
+  "draws": 100000,
+  "share_d_cheaper": 0.96084,
+  "share_a_cheaper": 0.03915999999999997,
+  "saving_mean": 12.968555170198607,
+  "saving_p5": 0.904557940053078,
+  "saving_p50": 11.874985869415239,
+  "saving_p95": 28.920271182896528,
+  "a_mean": 17.375145917117816,
+  "d_mean": 4.40659074691921
+ },
+ "one_way": [
+  {
+   "input": "p_banks_leave_a",
+   "low_value": 0.06740747113852057,
+   "high_value": 0.49101586444939216,
+   "saving_low": 2.669215870695001,
+   "saving_high": 21.996348815503517
+  },
+  {
+   "input": "banks_loss",
+   "low_value": 31.683533351067958,
+   "high_value": 78.65143133096963,
+   "saving_low": 8.21170667021359,
+   "saving_high": 17.605286266193925
+  },
+  {
+   "input": "p_banks_leave_d",
+   "low_value": 0.00021743310398001113,
+   "high_value": 0.18757284939778962,
+   "saving_low": 13.271329614630911,
+   "saving_high": 4.723238746225849
+  },
+  {
+   "input": "p_used_a",
+   "low_value": 0.169266271333364,
+   "high_value": 0.6555913032980087,
+   "saving_low": 9.26949703500023,
+   "saving_high": 12.916934774735065
+  },
+  {
+   "input": "forged_loss",
+   "low_value": 8.680770965923418,
+   "high_value": 21.5242413557098,
+   "saving_low": 10.197961902843918,
+   "saving_high": 12.895090684699058
+  },
+  {
+   "input": "p_key_left",
+   "low_value": 0.34542182793683235,
+   "high_value": 0.8297696077924565,
+   "saving_low": 9.886220497223642,
+   "saving_high": 12.005242034092
+  },
+  {
+   "input": "p_used_d",
+   "low_value": 0.0002188873310480612,
+   "high_value": 0.18748455454345883,
+   "saving_low": 11.37335834501714,
+   "saving_high": 9.968865840924058
+  },
+  {
+   "input": "p_destructive_a",
+   "low_value": 0.005634099464880609,
+   "high_value": 0.28217011824660876,
+   "saving_low": 10.528170497324403,
+   "saving_high": 11.910850591233043
+  },
+  {
+   "input": "cutover",
+   "low_value": 0.2641068945131444,
+   "high_value": 1.4345003499883042,
+   "saving_low": 11.585893105486855,
+   "saving_high": 10.415499650011697
+  },
+  {
+   "input": "p_destructive_d",
+   "low_value": 2.1865270583343972e-08,
+   "high_value": 0.10373293914710559,
+   "saving_low": 11.099999890673647,
+   "saving_high": 10.581335304264472
+  },
+  {
+   "input": "destructive_loss_musd",
+   "low_value": 3.4718515200394853,
+   "high_value": 8.631979529553377,
+   "saving_low": 10.877748121603158,
+   "saving_high": 11.29055836236427
+  },
+  {
+   "input": "rekey_musd",
+   "low_value": 0.2084035638431306,
+   "high_value": 0.5177902290699702,
+   "saving_low": 11.09159643615687,
+   "saving_high": 10.78220977093003
+  }
+ ],
+ "hypotheses": {
+  "h1": {
+   "holds": true,
+   "evidence": "46 of 50 numeric claims match (92.0%)"
+  },
+  "h2": {
+   "holds": false,
+   "evidence": "10 of 11 intervals match; B03 does not"
+  },
+  "h3": {
+   "holds": true,
+   "evidence": "as written 14.750 vs 3.875; unrounded 14.906 vs 3.906"
+  },
+  "h4": {
+   "holds": true,
+   "evidence": "D cheaper in 96.1% of draws"
+  },
+  "h5": {
+   "holds": true,
+   "evidence": "no input flips the decision"
+  },
+  "h6": {
+   "holds": true,
+   "evidence": "PKCS#8 2.484 kB, PKCS#1 2.456 kB"
+  }
+ },
+ "figures": {
+  "timeline": "figures/fig1_timeline.png",
+  "lines": "figures/fig2_expected_loss.png",
+  "one_way": "figures/fig3_one_way.png",
+  "monte_carlo": "figures/fig4_monte_carlo.png"
+ },
+ "tables": {
+  "packet": {
+   "columns": [
+    "ID",
+    "Where",
+    "Claim",
+    "Text says",
+    "Check gives",
+    "Verdict"
+   ],
+   "rows": [
+    {
+     "ID": "P01",
+     "Where": "Event 6, Ex. 16",
+     "Claim": "Hourly volume",
+     "Text says": "$17.7 million per hour",
+     "Check gives": "17.71 ($M per hour)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "P02",
+     "Where": "Ex. 16",
+     "Claim": "8-hour exposure",
+     "Text says": "8 Hours $141.6 million",
+     "Check gives": "141.67 ($M)",
+     "Verdict": "imprecise"
+    },
+    {
+     "ID": "P03",
+     "Where": "Event 4",
+     "Claim": "Outbound traffic",
+     "Text says": "Approximately 4.2 GB of outbound traffic",
+     "Check gives": "4.17 (GB, external destinations in Ex. 7)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "P04",
+     "Where": "Event 4",
+     "Claim": "Length of the beaconing",
+     "Text says": "periodically communicated with an external IP address during the previous 36 hours",
+     "Check gives": "11.86 (hours from the first EDR connection to 91.214.67.44 to 9:03 a.m.)",
+     "Verdict": "differs"
+    },
+    {
+     "ID": "P05",
+     "Where": "Event 3",
+     "Claim": "Patch age",
+     "Text says": "A patch has been available for 11 days",
+     "Check gives": "12 (days from release to the Monday briefing)",
+     "Verdict": "differs"
+    },
+    {
+     "ID": "P06",
+     "Where": "Event 5",
+     "Claim": "Certificate life left",
+     "Text says": "The corresponding certificate remains valid for another 14 months",
+     "Check gives": "13.93 (months)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "P07",
+     "Where": "Event 5",
+     "Claim": "Was the key accessed?",
+     "Text says": "Investigators cannot determine whether the private key was accessed or copied",
+     "Check gives": "\"Audit logging confirms that the private-key file was read.\" (Ex. 10)",
+     "Verdict": "contradicted"
+    },
+    {
+     "ID": "P08",
+     "Where": "Ex. 1 vs Ex. 6",
+     "Claim": "First outbound connection, SOC time vs EDR time",
+     "Text says": "Sunday 9:46 PM First unusual outbound connection",
+     "Check gives": "34.6 (minutes the SOC time lags the EDR record)",
+     "Verdict": "differs"
+    },
+    {
+     "ID": "P09",
+     "Where": "Ex. 1 vs Ex. 6",
+     "Claim": "Privileged process, SOC time vs EDR time",
+     "Text says": "Sunday 11:22 PM Privileged process launched",
+     "Check gives": "119.9 (minutes the SOC time lags the EDR record)",
+     "Verdict": "differs"
+    },
+    {
+     "ID": "P10",
+     "Where": "Ex. 1 vs Ex. 10",
+     "Claim": "Who touched the key at 5:02?",
+     "Text says": "Monday 5:02 AM Service account accesses certificate directory",
+     "Check gives": "\"PROCESS=/tmp/.cache-sync USER=root ACTION=READ FILE=/opt/novapay/certs/bank_partner_auth.key\" (Ex. 10)",
+     "Verdict": "contradicted"
+    },
+    {
+     "ID": "P11",
+     "Where": "Event 4 vs Ex. 1",
+     "Claim": "When was the unusual process found?",
+     "Text says": "At 9:03 a.m., analysts identify an unusual process",
+     "Check gives": "25 (minutes between the EDR alert (Ex. 1) and the time in Event 4)",
+     "Verdict": "differs"
+    }
+   ]
+  },
+  "brief": {
+   "columns": [
+    "ID",
+    "Where",
+    "Claim",
+    "Text says",
+    "Check gives",
+    "Verdict"
+   ],
+   "rows": [
+    {
+     "ID": "B01",
+     "Where": "p. 1",
+     "Claim": "Implant start after the updater",
+     "Text says": "within 14 seconds of the updater starting",
+     "Check gives": "14 (seconds)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B02",
+     "Where": "p. 2",
+     "Claim": "Age of the C2 domain at the update",
+     "Text says": "The C2 domain was registered Oct 2, 16 days before the update",
+     "Check gives": "16 (days)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B03",
+     "Where": "p. 2",
+     "Claim": "Patch age",
+     "Text says": "CVE-2026-48117 (CVSS 9.8) unpatched for 11 days",
+     "Check gives": "12 (days to the Monday briefing)",
+     "Verdict": "differs"
+    },
+    {
+     "ID": "B04",
+     "Where": "p. 2",
+     "Claim": "MFA approval time",
+     "Text says": "approved in 18 s",
+     "Check gives": "18 (seconds)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B05",
+     "Where": "p. 3",
+     "Claim": "The scenario's 4.2 GB",
+     "Text says": "The brief's 4.2 GB matches all external traffic (3.73 + 0.42 + 0.02 GB)",
+     "Check gives": "4.17 (GB)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B06",
+     "Where": "p. 3",
+     "Claim": "Traffic to approved services",
+     "Text says": "about 0.44 GB went to approved monitoring and Microsoft services",
+     "Check gives": "0.441 (GB)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B07",
+     "Where": "p. 3",
+     "Claim": "Share of flagged transactions",
+     "Text says": "0.007% of 612,417 transactions",
+     "Check gives": "0.0067 (%)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B08",
+     "Where": "p. 3",
+     "Claim": "SOC vs EDR gap, first connection",
+     "Text says": "The gaps differ (35 minutes and 2 hours)",
+     "Check gives": "34.6 (minutes)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B09",
+     "Where": "p. 3",
+     "Claim": "SOC vs EDR gap, root shell",
+     "Text says": "The gaps differ (35 minutes and 2 hours)",
+     "Check gives": "2 (hours)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B10",
+     "Where": "p. 3",
+     "Claim": "Span of the suspect traffic",
+     "Text says": "All suspect traffic therefore falls in the last 12 hours or so of that window",
+     "Check gives": "11.86 (hours from the first C2 connection to 9:03 a.m.)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B11",
+     "Where": "p. 4",
+     "Claim": "Time with root before detection",
+     "Text says": "Root on a Tier-1 server for about 11 hours",
+     "Check gives": "11.45 (hours from root (21:11:18) to the EDR alert (8:38))",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B12",
+     "Where": "p. 4",
+     "Claim": "Canary alert time",
+     "Text says": "about 21 seconds after fc-update started (21:11:03 to 21:11:24)",
+     "Check gives": "21 (seconds)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B13",
+     "Where": "p. 9",
+     "Claim": "8443 traffic after root",
+     "Text says": "the first 8443 traffic from FC-INTEGRATION-02 appears at 21:13:41, more than two minutes later",
+     "Check gives": "2.38 (minutes)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B14",
+     "Where": "p. 5",
+     "Claim": "Certificate life left",
+     "Text says": "The certificate is valid for another 14 months (expires Dec 17, 2027)",
+     "Check gives": "13.93 (months)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B15",
+     "Where": "p. 5",
+     "Claim": "Size of the stolen key file",
+     "Text says": "A 3072-bit RSA PEM file is about 2.5 KB",
+     "Check gives": "2.48 (kB (1,000 bytes), PKCS#8 PEM)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B16",
+     "Where": "p. 6",
+     "Claim": "1-hour exposure",
+     "Text says": "1 hour $17.7M",
+     "Check gives": "17.71 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B17",
+     "Where": "p. 6",
+     "Claim": "4-hour exposure",
+     "Text says": "4 hours $70.8M",
+     "Check gives": "70.83 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B18",
+     "Where": "p. 6",
+     "Claim": "8-hour exposure",
+     "Text says": "8 hours $141.6M",
+     "Check gives": "141.67 ($M)",
+     "Verdict": "imprecise"
+    },
+    {
+     "ID": "B19",
+     "Where": "p. 6",
+     "Claim": "1-hour share of a day",
+     "Text says": "4.2%",
+     "Check gives": "4.17 (%)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B20",
+     "Where": "p. 6",
+     "Claim": "4-hour share of a day",
+     "Text says": "16.7%",
+     "Check gives": "16.67 (%)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B21",
+     "Where": "p. 6",
+     "Claim": "8-hour share of a day",
+     "Text says": "33.3%",
+     "Check gives": "33.33 (%)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B22",
+     "Where": "p. 6",
+     "Claim": "1-hour fee loss",
+     "Text says": "≈ $44K",
+     "Check gives": "44.27 ($K at a 0.25% take rate)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B23",
+     "Where": "p. 6",
+     "Claim": "4-hour fee loss",
+     "Text says": "≈ $177K",
+     "Check gives": "177.08 ($K)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B24",
+     "Where": "p. 6",
+     "Claim": "8-hour fee loss",
+     "Text says": "≈ $354K",
+     "Check gives": "354.17 ($K)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B25",
+     "Where": "p. 6",
+     "Claim": "24-hour fee loss",
+     "Text says": "≈ $1.06M",
+     "Check gives": "1.06 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B26",
+     "Where": "p. 6",
+     "Claim": "2-hour cutover exposure",
+     "Text says": "target ≤ 2h, budget 4h ($35.4M–$70.8M deferred volume)",
+     "Check gives": "35.42 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "B27",
+     "Where": "p. 7",
+     "Claim": "Breach cost for financial firms",
+     "Text says": "Breach costs for financial firms average about $6.08M before any fraud (IBM, 2024)",
+     "Check gives": "6.08 ($M), IBM puts the 2024 average for financial firms at $6.08M, second highest of the 17 industries it studies.",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C01",
+     "Where": "p. 9",
+     "Claim": "One bank's share of a day",
+     "Text says": "about $25M ($425M ÷ 17)",
+     "Check gives": "25 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C02",
+     "Where": "p. 9",
+     "Claim": "Forged-instruction loss",
+     "Text says": "$12.5M ... about half of that",
+     "Check gives": "12.5 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C03",
+     "Where": "p. 9",
+     "Claim": "Fees from one bank a year",
+     "Text says": "about $22.8M a year in fees",
+     "Check gives": "22.81 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C04",
+     "Where": "p. 9",
+     "Claim": "Fees from all banks a year",
+     "Text says": "about $388M a year across 17 banks",
+     "Check gives": "387.81 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C05",
+     "Where": "p. 9",
+     "Claim": "Fees from two banks a year",
+     "Text says": "Losing two banks is roughly $45M a year",
+     "Check gives": "45.62 ($M)",
+     "Verdict": "imprecise"
+    },
+    {
+     "ID": "C06",
+     "Where": "p. 9",
+     "Claim": "Destructive outage",
+     "Text says": "Destructive outage: $5M ... about $1.06M ... plus ... about $4M",
+     "Check gives": "5.06 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C07",
+     "Where": "p. 9",
+     "Claim": "Cost of Option D",
+     "Text says": "$1.15M. The midpoint of the $0.2M–$1.5M cutover estimate, plus about $0.3M",
+     "Check gives": "1.15 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C08",
+     "Where": "p. 9",
+     "Claim": "Fraud chance, Option A",
+     "Text says": "24% (60% key taken × 40% used within 14 months)",
+     "Check gives": "24 (%)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C09",
+     "Where": "p. 9",
+     "Claim": "Fraud chance, Option D",
+     "Text says": "3% (60% × 5% used before the 72-hour rotation)",
+     "Check gives": "3 (%)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C10",
+     "Where": "p. 9",
+     "Claim": "Fraud line, Option A",
+     "Text says": "$3.00M",
+     "Check gives": "3 ($M, on the table's $12.5M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C11",
+     "Where": "p. 9",
+     "Claim": "Fraud line, Option D",
+     "Text says": "$0.38M",
+     "Check gives": "0.375 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C12",
+     "Where": "p. 9",
+     "Claim": "Bank line, Option A",
+     "Text says": "$11.25M",
+     "Check gives": "11.25 ($M, on the table's $45M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C13",
+     "Where": "p. 9",
+     "Claim": "Bank line, Option D",
+     "Text says": "$2.25M",
+     "Check gives": "2.25 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C14",
+     "Where": "p. 9",
+     "Claim": "Outage line, Option A",
+     "Text says": "$0.50M",
+     "Check gives": "0.5 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C15",
+     "Where": "p. 9",
+     "Claim": "Outage line, Option D",
+     "Text says": "$0.10M",
+     "Check gives": "0.1 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C16",
+     "Where": "p. 9",
+     "Claim": "Total, Option A",
+     "Text says": "Total expected loss $14.75M",
+     "Check gives": "14.75 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C17",
+     "Where": "p. 9",
+     "Claim": "Total, Option D",
+     "Text says": "Total expected loss $3.88M",
+     "Check gives": "3.88 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C18",
+     "Where": "p. 6",
+     "Claim": "Total, Option A, in Part V",
+     "Text says": "roughly $14.8M of expected loss",
+     "Check gives": "14.75 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C19",
+     "Where": "p. 6",
+     "Claim": "Total, Option D, in Part V",
+     "Text says": "about $3.9M for Option D",
+     "Check gives": "3.88 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C20",
+     "Where": "p. 9",
+     "Claim": "Saving from Option D",
+     "Text says": "Option D comes out about $10.9M cheaper",
+     "Check gives": "10.88 ($M)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C21",
+     "Where": "p. 9",
+     "Claim": "Break-even scale on Option A's chances",
+     "Text says": "$3.88M ÷ $14.75M ≈ 0.26",
+     "Check gives": "0.2627 (ratio)",
+     "Verdict": "matches"
+    },
+    {
+     "ID": "C22",
+     "Where": "p. 9",
+     "Claim": "Break-even chance of losing two banks",
+     "Text says": "roughly a 6% chance of losing two banks",
+     "Check gives": "6.57 (%)",
+     "Verdict": "differs"
+    },
+    {
+     "ID": "C23",
+     "Where": "p. 9",
+     "Claim": "Break-even chance of fraud",
+     "Text says": "and a 6% chance of fraud",
+     "Check gives": "6.31 (%)",
+     "Verdict": "matches"
+    }
+   ]
+  },
+  "summary": {
+   "columns": [
+    "Part",
+    "Matches",
+    "Imprecise",
+    "Differs",
+    "Contradicted",
+    "Unverified",
+    "Claims"
+   ],
+   "rows": [
+    {
+     "Part": "Does the case packet agree with itself (scenario text against the exhibits)?",
+     "Matches": 3,
+     "Imprecise": 1,
+     "Differs": 5,
+     "Contradicted": 2,
+     "Unverified": 0,
+     "Claims": 11
+    },
+    {
+     "Part": "Do the numbers and times in my brief recompute from the exhibits?",
+     "Matches": 46,
+     "Imprecise": 2,
+     "Differs": 2,
+     "Contradicted": 0,
+     "Unverified": 0,
+     "Claims": 50
+    }
+   ]
+  },
+  "corrections": {
+   "columns": [
+    "ID",
+    "Claim",
+    "Verdict",
+    "What the check shows"
+   ],
+   "rows": [
+    {
+     "ID": "P02",
+     "Claim": "8-hour exposure",
+     "Verdict": "imprecise",
+     "What the check shows": "141.67 ($M). The table multiplies the rounded hourly rate (17.7 x 8). A third of a day is 141.67."
+    },
+    {
+     "ID": "P04",
+     "Claim": "Length of the beaconing",
+     "Verdict": "differs",
+     "What the check shows": "11.86 (hours from the first EDR connection to 91.214.67.44 to 9:03 a.m.). Ex. 7 says the server had not talked to 91.214.67.44 in the prior 90 days, so no earlier contact exists to fill the gap."
+    },
+    {
+     "ID": "P05",
+     "Claim": "Patch age",
+     "Verdict": "differs",
+     "What the check shows": "12 (days from release to the Monday briefing). Counting to Sunday 18 October, the day of the update, gives 11."
+    },
+    {
+     "ID": "P07",
+     "Claim": "Was the key accessed?",
+     "Verdict": "contradicted",
+     "What the check shows": "\"Audit logging confirms that the private-key file was read.\" (Ex. 10). Copying is still unknown; access is not."
+    },
+    {
+     "ID": "P08",
+     "Claim": "First outbound connection, SOC time vs EDR time",
+     "Verdict": "differs",
+     "What the check shows": "34.6 (minutes the SOC time lags the EDR record). A zero gap is what one event in two logs should show; SOC times are to the minute."
+    },
+    {
+     "ID": "P09",
+     "Claim": "Privileged process, SOC time vs EDR time",
+     "Verdict": "differs",
+     "What the check shows": "119.9 (minutes the SOC time lags the EDR record). The two lags differ, so one clock offset cannot explain both."
+    },
+    {
+     "ID": "P10",
+     "Claim": "Who touched the key at 5:02?",
+     "Verdict": "contradicted",
+     "What the check shows": "\"PROCESS=/tmp/.cache-sync USER=root ACTION=READ FILE=/opt/novapay/certs/bank_partner_auth.key\" (Ex. 10). The service account's access is in Ex. 12 at about 4:18 a.m.; the 5:02 read was the implant running as root."
+    },
+    {
+     "ID": "P11",
+     "Claim": "When was the unusual process found?",
+     "Verdict": "differs",
+     "What the check shows": "25 (minutes between the EDR alert (Ex. 1) and the time in Event 4). 9:03 is the SEV-1 escalation in Ex. 1; the EDR alert came at 8:38."
+    },
+    {
+     "ID": "B03",
+     "Claim": "Patch age",
+     "Verdict": "differs",
+     "What the check shows": "12 (days to the Monday briefing). Copied from the scenario text (P05); 11 holds only if counted to Sunday."
+    },
+    {
+     "ID": "B18",
+     "Claim": "8-hour exposure",
+     "Verdict": "imprecise",
+     "What the check shows": "141.67 ($M). Copied from Ex. 16 (P02)."
+    },
+    {
+     "ID": "C05",
+     "Claim": "Fees from two banks a year",
+     "Verdict": "imprecise",
+     "What the check shows": "45.62 ($M). The table then uses $45M, not $45.6M, in the bank rows."
+    },
+    {
+     "ID": "C22",
+     "Claim": "Break-even chance of losing two banks",
+     "Verdict": "differs",
+     "What the check shows": "6.57 (%). 25% x 0.263 is 6.6%, which rounds to 7%."
+    }
+   ]
+  },
+  "evidence": {
+   "columns": [
+    "Value",
+    "Stored",
+    "Where",
+    "Quote",
+    "Found in PDF"
+   ],
+   "rows": [
+    {
+     "Value": "volume_day_musd",
+     "Stored": "425",
+     "Where": "Ex. 16",
+     "Quote": "$425 million per day",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "volume_hour_musd",
+     "Stored": "17.7",
+     "Where": "Ex. 16",
+     "Quote": "$17.7 million per hour",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "flow_c2_gb",
+     "Stored": "3.73",
+     "Where": "Ex. 7",
+     "Quote": "3.73 GB",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "flow_c2_sessions",
+     "Stored": "48",
+     "Where": "Ex. 7",
+     "Quote": "91.214.67.44 443 48",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "flow_monitor_mb",
+     "Stored": "419",
+     "Where": "Ex. 7",
+     "Quote": "419 MB",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "flow_microsoft_mb",
+     "Stored": "22",
+     "Where": "Ex. 7",
+     "Quote": "22 MB",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "flow_db_mb",
+     "Stored": "811",
+     "Where": "Ex. 7",
+     "Quote": "811 MB",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "burst1_mb",
+     "Stored": "780",
+     "Where": "Ex. 1",
+     "Quote": "Approximately 780 MB outbound transfer",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "burst2_gb",
+     "Stored": "1.6",
+     "Where": "Ex. 1",
+     "Quote": "Additional 1.6 GB outbound transfer",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "txn_count",
+     "Stored": "612417",
+     "Where": "Ex. 11",
+     "Quote": "612,417",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "txn_value_musd",
+     "Stored": "196.8",
+     "Where": "Ex. 11",
+     "Quote": "$196.8 million",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "txn_unusual",
+     "Stored": "41",
+     "Where": "Ex. 11",
+     "Quote": "Statistically unusual transactions: 41",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "txn_unusual_usd",
+     "Stored": "187440",
+     "Where": "Ex. 11",
+     "Quote": "$187,440",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "partner_banks",
+     "Stored": "17",
+     "Where": "Event 5",
+     "Quote": "coordination with 17 financial institutions",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "key_bits",
+     "Stored": "3072",
+     "Where": "Ex. 10",
+     "Quote": "Key Length: 3072 bits",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_mfa_push",
+     "Stored": "2026-10-18 20:44:51",
+     "Where": "Ex. 2",
+     "Quote": "2026-10-18 20:44:51",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_mfa_approve",
+     "Stored": "2026-10-18 20:45:09",
+     "Where": "Ex. 2",
+     "Quote": "2026-10-18 20:45:09",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_fc_update",
+     "Stored": "2026-10-18 21:11:03",
+     "Where": "Ex. 6",
+     "Quote": "21:11:03 └── fc-update",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_svcdiag",
+     "Stored": "2026-10-18 21:11:17",
+     "Where": "Ex. 6",
+     "Quote": "21:11:17 └── /tmp/.svcdiag",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_root",
+     "Stored": "2026-10-18 21:11:18",
+     "Where": "Ex. 6",
+     "Quote": "21:11:18 USER=root",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_c2_first_edr",
+     "Stored": "2026-10-18 21:11:24",
+     "Where": "Ex. 6",
+     "Quote": "21:11:24 NETWORK_CONNECTION DESTINATION=91.214.67.44",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_8443_first",
+     "Stored": "2026-10-18 21:13:41",
+     "Where": "Ex. 13",
+     "Quote": "2026-10-18 21:13:41",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_bash",
+     "Stored": "2026-10-18 21:22:06",
+     "Where": "Ex. 6",
+     "Quote": "21:22:06 └── bash",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_soc_first_outbound",
+     "Stored": "2026-10-18 21:46:00",
+     "Where": "Ex. 1",
+     "Quote": "Sunday 9:46 PM First unusual outbound connection",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_soc_priv_process",
+     "Stored": "2026-10-18 23:22:00",
+     "Where": "Ex. 1",
+     "Quote": "Sunday 11:22 PM Privileged process launched",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_svc_repo",
+     "Stored": "2026-10-19 04:18:00",
+     "Where": "Ex. 1",
+     "Quote": "Monday 4:18 AM Service account queries internal configuration repository",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_soc_cert_dir",
+     "Stored": "2026-10-19 05:02:00",
+     "Where": "Ex. 1",
+     "Quote": "Monday 5:02 AM Service account accesses certificate directory",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_key_open",
+     "Stored": "2026-10-19 05:01:53",
+     "Where": "Ex. 10",
+     "Quote": "05:01:53 PROCESS=/tmp/.cache-sync USER=root ACTION=OPEN",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_key_read",
+     "Stored": "2026-10-19 05:02:07",
+     "Where": "Ex. 10",
+     "Quote": "05:02:07 PROCESS=/tmp/.cache-sync USER=root ACTION=READ",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_edr_alert",
+     "Stored": "2026-10-19 08:38:00",
+     "Where": "Ex. 1",
+     "Quote": "Monday 8:38 AM EDR alert identifies unknown elevated process",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_sev1",
+     "Stored": "2026-10-19 09:03:00",
+     "Where": "Ex. 1",
+     "Quote": "Monday 9:03 AM Incident escalated to SEV-1",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_event4_process",
+     "Stored": "2026-10-19 09:03:00",
+     "Where": "Event 4",
+     "Quote": "At 9:03 a.m., analysts identify an unusual process",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "t_bridge",
+     "Stored": "2026-10-19 09:40:00",
+     "Where": "Ex. 1",
+     "Quote": "Monday 9:40 AM Executive incident bridge begins",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "d_domain_registered",
+     "Stored": "2026-10-02",
+     "Where": "Ex. 8",
+     "Quote": "Registered: October 2, 2026",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "d_patch_released",
+     "Stored": "2026-10-07",
+     "Where": "Ex. 4",
+     "Quote": "Vendor Patch Released: October 7, 2026",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "d_update",
+     "Stored": "2026-10-18",
+     "Where": "Ex. 2",
+     "Quote": "2026-10-18",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "d_briefing",
+     "Stored": "2026-10-19",
+     "Where": "cover",
+     "Quote": "Case Date: October 19, 2026",
+     "Found in PDF": "yes"
+    },
+    {
+     "Value": "d_cert_expiry",
+     "Stored": "2027-12-17",
+     "Where": "Ex. 10",
+     "Quote": "Certificate Expiration: December 17, 2027",
+     "Found in PDF": "yes"
+    }
+   ]
+  },
+  "sources": {
+   "columns": [
+    "Source",
+    "Type",
+    "Link"
+   ],
+   "rows": [
+    {
+     "Source": "NovaPay Cyber Incident: Incident Evidence Packet, Exhibits 1-16 (course case material, 2026)",
+     "Type": "case",
+     "Link": ""
+    },
+    {
+     "Source": "Cybersecurity Incident: The $47 Million Question, assignment scenario (course case material, 2026)",
+     "Type": "case",
+     "Link": ""
+    },
+    {
+     "Source": "IBM Security Intelligence, Cost of a data breach 2024: Financial industry (13 August 2024)",
+     "Type": "industry report",
+     "Link": "https://securityintelligence.com/articles/cost-of-a-data-breach-2024-financial-industry"
+    },
+    {
+     "Source": "Edwards and Weaver, The Cybersecurity Guide to Governance, Risk, and Compliance (Wiley, 2024)",
+     "Type": "textbook",
+     "Link": ""
+    }
+   ]
+  },
+  "decision": {
+   "columns": [
+    "Driver",
+    "Option A, $M",
+    "Option D, $M"
+   ],
+   "rows": [
+    {
+     "Driver": "forged",
+     "Option A, $M": 3.0,
+     "Option D, $M": 0.375
+    },
+    {
+     "Driver": "banks",
+     "Option A, $M": 11.406,
+     "Option D, $M": 2.281
+    },
+    {
+     "Driver": "outage",
+     "Option A, $M": 0.5,
+     "Option D, $M": 0.1
+    },
+    {
+     "Driver": "cutover",
+     "Option A, $M": 0.0,
+     "Option D, $M": 1.15
+    },
+    {
+     "Driver": "total",
+     "Option A, $M": 14.906,
+     "Option D, $M": 3.906
+    }
+   ]
+  },
+  "break_even": {
+   "columns": [
+    "Input",
+    "Point value",
+    "Value where A = D",
+    "Reachable?"
+   ],
+   "rows": [
+    {
+     "Input": "chance the key left NovaPay",
+     "Point value": 0.6,
+     "Value where A = D": -1.9143,
+     "Reachable?": "no"
+    },
+    {
+     "Input": "chance a stolen key is used, A",
+     "Point value": 0.4,
+     "Value where A = D": -1.0667,
+     "Reachable?": "no"
+    },
+    {
+     "Input": "chance it is used before rotation, D",
+     "Point value": 0.05,
+     "Value where A = D": 1.5167,
+     "Reachable?": "no"
+    },
+    {
+     "Input": "chance two banks leave, A",
+     "Point value": 0.25,
+     "Value where A = D": 0.0089,
+     "Reachable?": "yes"
+    },
+    {
+     "Input": "chance two banks leave, D",
+     "Point value": 0.05,
+     "Value where A = D": 0.2911,
+     "Reachable?": "yes"
+    },
+    {
+     "Input": "chance of a destructive outage, A",
+     "Point value": 0.1,
+     "Value where A = D": -2.1,
+     "Reachable?": "no"
+    },
+    {
+     "Input": "chance of a destructive outage, D",
+     "Point value": 0.02,
+     "Value where A = D": 2.22,
+     "Reachable?": "no"
+    },
+    {
+     "Input": "loss from forged instructions",
+     "Point value": 12.5,
+     "Value where A = D": -39.881,
+     "Reachable?": "no"
+    },
+    {
+     "Input": "fees lost with two banks",
+     "Point value": 45.625,
+     "Value where A = D": -9.375,
+     "Reachable?": "no"
+    },
+    {
+     "Input": "loss from a destructive outage",
+     "Point value": 5.0,
+     "Value where A = D": -132.5,
+     "Reachable?": "no"
+    },
+    {
+     "Input": "cutover cost",
+     "Point value": 0.85,
+     "Value where A = D": 11.85,
+     "Reachable?": "yes"
+    },
+    {
+     "Input": "re-keying cost",
+     "Point value": 0.3,
+     "Value where A = D": 11.3,
+     "Reachable?": "yes"
+    }
+   ]
+  },
+  "one_way": {
+   "columns": [
+    "Input",
+    "5th pct",
+    "95th pct",
+    "Saving at 5th, $M",
+    "Saving at 95th, $M"
+   ],
+   "rows": [
+    {
+     "Input": "chance two banks leave, A",
+     "5th pct": 0.0674,
+     "95th pct": 0.491,
+     "Saving at 5th, $M": 2.67,
+     "Saving at 95th, $M": 22.0
+    },
+    {
+     "Input": "fees lost with two banks",
+     "5th pct": 31.6835,
+     "95th pct": 78.6514,
+     "Saving at 5th, $M": 8.21,
+     "Saving at 95th, $M": 17.61
+    },
+    {
+     "Input": "chance two banks leave, D",
+     "5th pct": 0.0002,
+     "95th pct": 0.1876,
+     "Saving at 5th, $M": 13.27,
+     "Saving at 95th, $M": 4.72
+    },
+    {
+     "Input": "chance a stolen key is used, A",
+     "5th pct": 0.1693,
+     "95th pct": 0.6556,
+     "Saving at 5th, $M": 9.27,
+     "Saving at 95th, $M": 12.92
+    },
+    {
+     "Input": "loss from forged instructions",
+     "5th pct": 8.6808,
+     "95th pct": 21.5242,
+     "Saving at 5th, $M": 10.2,
+     "Saving at 95th, $M": 12.9
+    },
+    {
+     "Input": "chance the key left NovaPay",
+     "5th pct": 0.3454,
+     "95th pct": 0.8298,
+     "Saving at 5th, $M": 9.89,
+     "Saving at 95th, $M": 12.01
+    },
+    {
+     "Input": "chance it is used before rotation, D",
+     "5th pct": 0.0002,
+     "95th pct": 0.1875,
+     "Saving at 5th, $M": 11.37,
+     "Saving at 95th, $M": 9.97
+    },
+    {
+     "Input": "chance of a destructive outage, A",
+     "5th pct": 0.0056,
+     "95th pct": 0.2822,
+     "Saving at 5th, $M": 10.53,
+     "Saving at 95th, $M": 11.91
+    },
+    {
+     "Input": "cutover cost",
+     "5th pct": 0.2641,
+     "95th pct": 1.4345,
+     "Saving at 5th, $M": 11.59,
+     "Saving at 95th, $M": 10.42
+    },
+    {
+     "Input": "chance of a destructive outage, D",
+     "5th pct": 0.0,
+     "95th pct": 0.1037,
+     "Saving at 5th, $M": 11.1,
+     "Saving at 95th, $M": 10.58
+    },
+    {
+     "Input": "loss from a destructive outage",
+     "5th pct": 3.4719,
+     "95th pct": 8.632,
+     "Saving at 5th, $M": 10.88,
+     "Saving at 95th, $M": 11.29
+    },
+    {
+     "Input": "re-keying cost",
+     "5th pct": 0.2084,
+     "95th pct": 0.5178,
+     "Saving at 5th, $M": 11.09,
+     "Saving at 95th, $M": 10.78
+    }
+   ]
+  },
+  "claims": {
+   "columns": [
+    "Claim",
+    "What I registered",
+    "Result",
+    "Holds?"
+   ],
+   "rows": [
+    {
+     "Claim": "h1",
+     "What I registered": "At least 90% of the numeric claims in my brief match the exhibits within half a unit of their last digit.",
+     "Result": "46 of 50 numeric claims match (92.0%)",
+     "Holds?": "yes"
+    },
+    {
+     "Claim": "h2",
+     "What I registered": "Every time interval my brief states (seconds, minutes, hours, days) agrees with the exhibit timestamps.",
+     "Result": "10 of 11 intervals match; B03 does not",
+     "Holds?": "no"
+    },
+    {
+     "Claim": "h3",
+     "What I registered": "Recomputed from the brief's own inputs, Option D has the lower expected loss (14.75 versus 3.88, $M).",
+     "Result": "as written 14.750 vs 3.875; unrounded 14.906 vs 3.906",
+     "Holds?": "yes"
+    },
+    {
+     "Claim": "h4",
+     "What I registered": "With every input drawn from the ranges below, Option D is cheaper than Option A in at least 90% of draws.",
+     "Result": "D cheaper in 96.1% of draws",
+     "Holds?": "yes"
+    },
+    {
+     "Claim": "h5",
+     "What I registered": "No single input, moved alone from its 5th to its 95th percentile, makes Option A cheaper than Option D.",
+     "Result": "no input flips the decision",
+     "Holds?": "yes"
+    },
+    {
+     "Claim": "h6",
+     "What I registered": "A PEM-encoded RSA-3072 private key is between 2.3 and 2.6 KB, so it fits in any one of the 48 sessions.",
+     "Result": "PKCS#8 2.484 kB, PKCS#1 2.456 kB",
+     "Holds?": "yes"
+    }
+   ]
+  }
+ },
+ "prose": {
+  "n_claims": 61,
+  "n_ok": 49,
+  "n_brief": 50,
+  "n_brief_ok": 46,
+  "n_brief_num": 50,
+  "n_brief_num_ok": 46,
+  "n_packet": 11,
+  "n_packet_ok": 3,
+  "n_packet_bad": 8,
+  "n_hold": 5,
+  "n_hyp": 6,
+  "p04_hours": 11.86,
+  "p05_days": 12.0,
+  "p08_min": 34.6,
+  "p09_min": 119.9,
+  "p11_min": 25.0,
+  "c05": 45.625,
+  "c22": 6.567796610169491,
+  "b18": 141.66666666666666,
+  "b11_bridge_h": 12.478333333333333,
+  "key_share_of_session": 0.0031968257372654157,
+  "flips": "",
+  "be_banks_a": 0.008904109589041096,
+  "be_used_a": -1.0666666666666667,
+  "be_key_left": -1.9142857142857144,
+  "be_cutover": 11.85,
+  "be_banks_loss": -9.374999999999991,
+  "n_infeasible": 8,
+  "n_be": 12,
+  "one_in": 25.0,
+  "ow_banks_a_low": 2.669215870695001,
+  "b18_gap": 0.06666666666666288,
+  "c05_gap": 0.625,
+  "c22_gap": 0.5677966101694913,
+  "p05_gap": 1.0,
+  "b01": 14.0,
+  "b02": 16.0,
+  "b04": 18.0,
+  "b13_min": 2.3833333333333333,
+  "beta_lo": 0.0673116135687027,
+  "beta_hi": 0.4916369651474135
+ }
+}

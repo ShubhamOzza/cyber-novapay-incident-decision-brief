@@ -1,0 +1,14 @@
+{
+ "tag": "Course project",
+ "title": "Re-checking a Cyber Incident Decision Brief",
+ "desc": "My cyber incident decision brief for a fictional payment processor, re-checked against the case's evidence packet: 46 of 50 numbers recompute, the packet fails 8 of its own cross-checks, and the contain-and-cut-over call wins in 96% of Monte Carlo draws.",
+ "stack": [
+  "Python",
+  "Decision analysis",
+  "Monte Carlo",
+  "Incident response",
+  "PKI"
+ ],
+ "page": "projects/cyber-novapay-incident-decision-brief.html",
+ "thumb": "<svg viewBox=\"0 0 320 160\" preserveAspectRatio=\"none\"><text x=\"160\" y=\"16\" font-family=\"IBM Plex Mono,monospace\" font-size=\"8.5\" fill=\"rgba(20,30,20,.45)\" text-anchor=\"middle\">EXPECTED LOSS BY DRIVER, A VS D</text><rect x=\"30\" y=\"28\" width=\"71.0\" height=\"12\" rx=\"3\" fill=\"#f47230\"/><rect x=\"30\" y=\"42\" width=\"8.9\" height=\"12\" rx=\"3\" fill=\"#257de0\"/><rect x=\"30\" y=\"60\" width=\"270.0\" height=\"12\" rx=\"3\" fill=\"#f47230\"/><rect x=\"30\" y=\"74\" width=\"54.0\" height=\"12\" rx=\"3\" fill=\"#257de0\"/><rect x=\"30\" y=\"92\" width=\"11.8\" height=\"12\" rx=\"3\" fill=\"#f47230\"/><rect x=\"30\" y=\"106\" width=\"2.4\" height=\"12\" rx=\"3\" fill=\"#257de0\"/><rect x=\"30\" y=\"124\" width=\"0.5\" height=\"12\" rx=\"3\" fill=\"#f47230\"/><rect x=\"30\" y=\"138\" width=\"27.2\" height=\"12\" rx=\"3\" fill=\"#257de0\"/></svg>"
+}

@@ -1,0 +1,1044 @@
+{
+ "about": "Exhibit values from the NovaPay evidence packet and the course scenario, quoted with where they appear, and the claims from the packet and from my brief that are checked against them. The packet itself is course material and stays out of the repository; when it is present locally, every quote below is searched for in it.",
+ "sources": {
+  "packet": {
+   "name": "NovaPay Cyber Incident: Incident Evidence Packet, Exhibits 1-16 (course case material, 2026)",
+   "url": "",
+   "type": "case"
+  },
+  "scenario": {
+   "name": "Cybersecurity Incident: The $47 Million Question, assignment scenario (course case material, 2026)",
+   "url": "",
+   "type": "case"
+  },
+  "ibm": {
+   "name": "IBM Security Intelligence, Cost of a data breach 2024: Financial industry (13 August 2024)",
+   "url": "https://securityintelligence.com/articles/cost-of-a-data-breach-2024-financial-industry",
+   "type": "industry report"
+  },
+  "edwards": {
+   "name": "Edwards and Weaver, The Cybersecurity Guide to Governance, Risk, and Compliance (Wiley, 2024)",
+   "url": "",
+   "type": "textbook"
+  }
+ },
+ "refs": {
+  "book": "Edwards, J. and Weaver, G. (2024). The Cybersecurity Guide to Governance, Risk, and Compliance. Wiley.",
+  "risk_appetite_page": 78,
+  "ir_chapter": 30,
+  "ir_page": 521
+ },
+ "brief": {
+  "pages": 9,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "chosen": "D",
+  "submitted": "October 2026"
+ },
+ "evidence": {
+  "volume_day_musd": {
+   "value": 425,
+   "where": "Ex. 16",
+   "quote": "$425 million per day",
+   "source": "packet",
+   "kind": "number"
+  },
+  "volume_hour_musd": {
+   "value": 17.7,
+   "where": "Ex. 16",
+   "quote": "$17.7 million per hour",
+   "source": "packet",
+   "kind": "number"
+  },
+  "flow_c2_gb": {
+   "value": 3.73,
+   "where": "Ex. 7",
+   "quote": "3.73 GB",
+   "source": "packet",
+   "kind": "number"
+  },
+  "flow_c2_sessions": {
+   "value": 48,
+   "where": "Ex. 7",
+   "quote": "91.214.67.44 443 48",
+   "source": "packet",
+   "kind": "number"
+  },
+  "flow_monitor_mb": {
+   "value": 419,
+   "where": "Ex. 7",
+   "quote": "419 MB",
+   "source": "packet",
+   "kind": "number"
+  },
+  "flow_microsoft_mb": {
+   "value": 22,
+   "where": "Ex. 7",
+   "quote": "22 MB",
+   "source": "packet",
+   "kind": "number"
+  },
+  "flow_db_mb": {
+   "value": 811,
+   "where": "Ex. 7",
+   "quote": "811 MB",
+   "source": "packet",
+   "kind": "number"
+  },
+  "burst1_mb": {
+   "value": 780,
+   "where": "Ex. 1",
+   "quote": "Approximately 780 MB outbound transfer",
+   "source": "packet",
+   "kind": "number"
+  },
+  "burst2_gb": {
+   "value": 1.6,
+   "where": "Ex. 1",
+   "quote": "Additional 1.6 GB outbound transfer",
+   "source": "packet",
+   "kind": "number"
+  },
+  "txn_count": {
+   "value": 612417,
+   "where": "Ex. 11",
+   "quote": "612,417",
+   "source": "packet",
+   "kind": "number"
+  },
+  "txn_value_musd": {
+   "value": 196.8,
+   "where": "Ex. 11",
+   "quote": "$196.8 million",
+   "source": "packet",
+   "kind": "number"
+  },
+  "txn_unusual": {
+   "value": 41,
+   "where": "Ex. 11",
+   "quote": "Statistically unusual transactions: 41",
+   "source": "packet",
+   "kind": "number"
+  },
+  "txn_unusual_usd": {
+   "value": 187440,
+   "where": "Ex. 11",
+   "quote": "$187,440",
+   "source": "packet",
+   "kind": "number"
+  },
+  "partner_banks": {
+   "value": 17,
+   "where": "Event 5",
+   "quote": "coordination with 17 financial institutions",
+   "source": "scenario",
+   "kind": "number"
+  },
+  "key_bits": {
+   "value": 3072,
+   "where": "Ex. 10",
+   "quote": "Key Length: 3072 bits",
+   "source": "packet",
+   "kind": "number"
+  },
+  "t_mfa_push": {
+   "value": "2026-10-18 20:44:51",
+   "where": "Ex. 2",
+   "quote": "2026-10-18 20:44:51",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_mfa_approve": {
+   "value": "2026-10-18 20:45:09",
+   "where": "Ex. 2",
+   "quote": "2026-10-18 20:45:09",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_fc_update": {
+   "value": "2026-10-18 21:11:03",
+   "where": "Ex. 6",
+   "quote": "21:11:03 └── fc-update",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_svcdiag": {
+   "value": "2026-10-18 21:11:17",
+   "where": "Ex. 6",
+   "quote": "21:11:17 └── /tmp/.svcdiag",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_root": {
+   "value": "2026-10-18 21:11:18",
+   "where": "Ex. 6",
+   "quote": "21:11:18 USER=root",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_c2_first_edr": {
+   "value": "2026-10-18 21:11:24",
+   "where": "Ex. 6",
+   "quote": "21:11:24 NETWORK_CONNECTION DESTINATION=91.214.67.44",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_8443_first": {
+   "value": "2026-10-18 21:13:41",
+   "where": "Ex. 13",
+   "quote": "2026-10-18 21:13:41",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_bash": {
+   "value": "2026-10-18 21:22:06",
+   "where": "Ex. 6",
+   "quote": "21:22:06 └── bash",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_soc_first_outbound": {
+   "value": "2026-10-18 21:46:00",
+   "where": "Ex. 1",
+   "quote": "Sunday 9:46 PM First unusual outbound connection",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_soc_priv_process": {
+   "value": "2026-10-18 23:22:00",
+   "where": "Ex. 1",
+   "quote": "Sunday 11:22 PM Privileged process launched",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_svc_repo": {
+   "value": "2026-10-19 04:18:00",
+   "where": "Ex. 1",
+   "quote": "Monday 4:18 AM Service account queries internal configuration repository",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_soc_cert_dir": {
+   "value": "2026-10-19 05:02:00",
+   "where": "Ex. 1",
+   "quote": "Monday 5:02 AM Service account accesses certificate directory",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_key_open": {
+   "value": "2026-10-19 05:01:53",
+   "where": "Ex. 10",
+   "quote": "05:01:53 PROCESS=/tmp/.cache-sync USER=root ACTION=OPEN",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_key_read": {
+   "value": "2026-10-19 05:02:07",
+   "where": "Ex. 10",
+   "quote": "05:02:07 PROCESS=/tmp/.cache-sync USER=root ACTION=READ",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_edr_alert": {
+   "value": "2026-10-19 08:38:00",
+   "where": "Ex. 1",
+   "quote": "Monday 8:38 AM EDR alert identifies unknown elevated process",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_sev1": {
+   "value": "2026-10-19 09:03:00",
+   "where": "Ex. 1",
+   "quote": "Monday 9:03 AM Incident escalated to SEV-1",
+   "source": "packet",
+   "kind": "time"
+  },
+  "t_event4_process": {
+   "value": "2026-10-19 09:03:00",
+   "where": "Event 4",
+   "quote": "At 9:03 a.m., analysts identify an unusual process",
+   "source": "scenario",
+   "kind": "time"
+  },
+  "t_bridge": {
+   "value": "2026-10-19 09:40:00",
+   "where": "Ex. 1",
+   "quote": "Monday 9:40 AM Executive incident bridge begins",
+   "source": "packet",
+   "kind": "time"
+  },
+  "d_domain_registered": {
+   "value": "2026-10-02",
+   "where": "Ex. 8",
+   "quote": "Registered: October 2, 2026",
+   "source": "packet",
+   "kind": "time"
+  },
+  "d_patch_released": {
+   "value": "2026-10-07",
+   "where": "Ex. 4",
+   "quote": "Vendor Patch Released: October 7, 2026",
+   "source": "packet",
+   "kind": "time"
+  },
+  "d_update": {
+   "value": "2026-10-18",
+   "where": "Ex. 2",
+   "quote": "2026-10-18",
+   "source": "packet",
+   "kind": "time"
+  },
+  "d_briefing": {
+   "value": "2026-10-19",
+   "where": "cover",
+   "quote": "Case Date: October 19, 2026",
+   "source": "packet",
+   "kind": "time"
+  },
+  "d_cert_expiry": {
+   "value": "2027-12-17",
+   "where": "Ex. 10",
+   "quote": "Certificate Expiration: December 17, 2027",
+   "source": "packet",
+   "kind": "time"
+  }
+ },
+ "claims": [
+  {
+   "id": "P01",
+   "part": "packet",
+   "kind": "number",
+   "where": "Event 6, Ex. 16",
+   "topic": "Hourly volume",
+   "deck_text": "$17.7 million per hour",
+   "deck": "17.7",
+   "expr": "volume_day_musd/24",
+   "unit": "$M per hour",
+   "note": ""
+  },
+  {
+   "id": "P02",
+   "part": "packet",
+   "kind": "number",
+   "where": "Ex. 16",
+   "topic": "8-hour exposure",
+   "deck_text": "8 Hours $141.6 million",
+   "deck": "141.6",
+   "expr": "volume_day_musd*8/24",
+   "unit": "$M",
+   "note": "The table multiplies the rounded hourly rate (17.7 x 8). A third of a day is 141.67."
+  },
+  {
+   "id": "P03",
+   "part": "packet",
+   "kind": "number",
+   "where": "Event 4",
+   "topic": "Outbound traffic",
+   "deck_text": "Approximately 4.2 GB of outbound traffic",
+   "deck": "4.2",
+   "expr": "flow_c2_gb + (flow_monitor_mb + flow_microsoft_mb)/1000",
+   "unit": "GB, external destinations in Ex. 7",
+   "note": "The internal database flow (811 MB) is left out; it never leaves NovaPay."
+  },
+  {
+   "id": "P04",
+   "part": "packet",
+   "kind": "number",
+   "where": "Event 4",
+   "topic": "Length of the beaconing",
+   "deck_text": "periodically communicated with an external IP address during the previous 36 hours",
+   "deck": "36",
+   "expr": "hours(t_c2_first_edr, t_event4_process)",
+   "unit": "hours from the first EDR connection to 91.214.67.44 to 9:03 a.m.",
+   "note": "Ex. 7 says the server had not talked to 91.214.67.44 in the prior 90 days, so no earlier contact exists to fill the gap."
+  },
+  {
+   "id": "P05",
+   "part": "packet",
+   "kind": "number",
+   "where": "Event 3",
+   "topic": "Patch age",
+   "deck_text": "A patch has been available for 11 days",
+   "deck": "11",
+   "expr": "days(d_patch_released, d_briefing)",
+   "unit": "days from release to the Monday briefing",
+   "note": "Counting to Sunday 18 October, the day of the update, gives 11."
+  },
+  {
+   "id": "P06",
+   "part": "packet",
+   "kind": "number",
+   "where": "Event 5",
+   "topic": "Certificate life left",
+   "deck_text": "The corresponding certificate remains valid for another 14 months",
+   "deck": "14",
+   "expr": "months(d_briefing, d_cert_expiry)",
+   "unit": "months",
+   "note": ""
+  },
+  {
+   "id": "P07",
+   "part": "packet",
+   "kind": "text",
+   "where": "Event 5",
+   "topic": "Was the key accessed?",
+   "deck_text": "Investigators cannot determine whether the private key was accessed or copied",
+   "verdict": "contradicted",
+   "quote": "Audit logging confirms that the private-key file was read.",
+   "quote_where": "Ex. 10",
+   "note": "Copying is still unknown; access is not."
+  },
+  {
+   "id": "P08",
+   "part": "packet",
+   "kind": "number",
+   "where": "Ex. 1 vs Ex. 6",
+   "topic": "First outbound connection, SOC time vs EDR time",
+   "deck_text": "Sunday 9:46 PM First unusual outbound connection",
+   "deck": "0",
+   "expr": "minutes(t_c2_first_edr, t_soc_first_outbound)",
+   "unit": "minutes the SOC time lags the EDR record",
+   "note": "A zero gap is what one event in two logs should show; SOC times are to the minute."
+  },
+  {
+   "id": "P09",
+   "part": "packet",
+   "kind": "number",
+   "where": "Ex. 1 vs Ex. 6",
+   "topic": "Privileged process, SOC time vs EDR time",
+   "deck_text": "Sunday 11:22 PM Privileged process launched",
+   "deck": "0",
+   "expr": "minutes(t_bash, t_soc_priv_process)",
+   "unit": "minutes the SOC time lags the EDR record",
+   "note": "The two lags differ, so one clock offset cannot explain both."
+  },
+  {
+   "id": "P10",
+   "part": "packet",
+   "kind": "text",
+   "where": "Ex. 1 vs Ex. 10",
+   "topic": "Who touched the key at 5:02?",
+   "deck_text": "Monday 5:02 AM Service account accesses certificate directory",
+   "verdict": "contradicted",
+   "quote": "PROCESS=/tmp/.cache-sync USER=root ACTION=READ FILE=/opt/novapay/certs/bank_partner_auth.key",
+   "quote_where": "Ex. 10",
+   "note": "The service account's access is in Ex. 12 at about 4:18 a.m.; the 5:02 read was the implant running as root."
+  },
+  {
+   "id": "P11",
+   "part": "packet",
+   "kind": "number",
+   "where": "Event 4 vs Ex. 1",
+   "topic": "When was the unusual process found?",
+   "deck_text": "At 9:03 a.m., analysts identify an unusual process",
+   "deck": "0",
+   "expr": "minutes(t_edr_alert, t_event4_process)",
+   "unit": "minutes between the EDR alert (Ex. 1) and the time in Event 4",
+   "note": "9:03 is the SEV-1 escalation in Ex. 1; the EDR alert came at 8:38."
+  },
+  {
+   "id": "B01",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 1",
+   "topic": "Implant start after the updater",
+   "deck_text": "within 14 seconds of the updater starting",
+   "deck": "14",
+   "expr": "seconds(t_fc_update, t_svcdiag)",
+   "unit": "seconds",
+   "note": ""
+  },
+  {
+   "id": "B02",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 2",
+   "topic": "Age of the C2 domain at the update",
+   "deck_text": "The C2 domain was registered Oct 2, 16 days before the update",
+   "deck": "16",
+   "expr": "days(d_domain_registered, d_update)",
+   "unit": "days",
+   "note": ""
+  },
+  {
+   "id": "B03",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 2",
+   "topic": "Patch age",
+   "deck_text": "CVE-2026-48117 (CVSS 9.8) unpatched for 11 days",
+   "deck": "11",
+   "expr": "days(d_patch_released, d_briefing)",
+   "unit": "days to the Monday briefing",
+   "note": "Copied from the scenario text (P05); 11 holds only if counted to Sunday."
+  },
+  {
+   "id": "B04",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 2",
+   "topic": "MFA approval time",
+   "deck_text": "approved in 18 s",
+   "deck": "18",
+   "expr": "seconds(t_mfa_push, t_mfa_approve)",
+   "unit": "seconds",
+   "note": ""
+  },
+  {
+   "id": "B05",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 3",
+   "topic": "The scenario's 4.2 GB",
+   "deck_text": "The brief's 4.2 GB matches all external traffic (3.73 + 0.42 + 0.02 GB)",
+   "deck": "4.2",
+   "expr": "flow_c2_gb + (flow_monitor_mb + flow_microsoft_mb)/1000",
+   "unit": "GB",
+   "note": ""
+  },
+  {
+   "id": "B06",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 3",
+   "topic": "Traffic to approved services",
+   "deck_text": "about 0.44 GB went to approved monitoring and Microsoft services",
+   "deck": "0.44",
+   "expr": "(flow_monitor_mb + flow_microsoft_mb)/1000",
+   "unit": "GB",
+   "note": ""
+  },
+  {
+   "id": "B07",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 3",
+   "topic": "Share of flagged transactions",
+   "deck_text": "0.007% of 612,417 transactions",
+   "deck": "0.007",
+   "expr": "100*txn_unusual/txn_count",
+   "unit": "%",
+   "note": ""
+  },
+  {
+   "id": "B08",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 3",
+   "topic": "SOC vs EDR gap, first connection",
+   "deck_text": "The gaps differ (35 minutes and 2 hours)",
+   "deck": "35",
+   "expr": "minutes(t_c2_first_edr, t_soc_first_outbound)",
+   "unit": "minutes",
+   "note": ""
+  },
+  {
+   "id": "B09",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 3",
+   "topic": "SOC vs EDR gap, root shell",
+   "deck_text": "The gaps differ (35 minutes and 2 hours)",
+   "deck": "2",
+   "expr": "hours(t_bash, t_soc_priv_process)",
+   "unit": "hours",
+   "note": ""
+  },
+  {
+   "id": "B10",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 3",
+   "topic": "Span of the suspect traffic",
+   "deck_text": "All suspect traffic therefore falls in the last 12 hours or so of that window",
+   "deck": "12",
+   "expr": "hours(t_c2_first_edr, t_event4_process)",
+   "unit": "hours from the first C2 connection to 9:03 a.m.",
+   "note": ""
+  },
+  {
+   "id": "B11",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 4",
+   "topic": "Time with root before detection",
+   "deck_text": "Root on a Tier-1 server for about 11 hours",
+   "deck": "11",
+   "expr": "hours(t_root, t_edr_alert)",
+   "unit": "hours from root (21:11:18) to the EDR alert (8:38)",
+   "note": "Counted to the 9:40 bridge it is closer to 12.5 hours; the implant was still live."
+  },
+  {
+   "id": "B12",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 4",
+   "topic": "Canary alert time",
+   "deck_text": "about 21 seconds after fc-update started (21:11:03 to 21:11:24)",
+   "deck": "21",
+   "expr": "seconds(t_fc_update, t_c2_first_edr)",
+   "unit": "seconds",
+   "note": ""
+  },
+  {
+   "id": "B13",
+   "part": "brief",
+   "kind": "at_least",
+   "where": "p. 9",
+   "topic": "8443 traffic after root",
+   "deck_text": "the first 8443 traffic from FC-INTEGRATION-02 appears at 21:13:41, more than two minutes later",
+   "deck": "2",
+   "expr": "minutes(t_root, t_8443_first)",
+   "unit": "minutes",
+   "note": ""
+  },
+  {
+   "id": "B14",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 5",
+   "topic": "Certificate life left",
+   "deck_text": "The certificate is valid for another 14 months (expires Dec 17, 2027)",
+   "deck": "14",
+   "expr": "months(d_briefing, d_cert_expiry)",
+   "unit": "months",
+   "note": ""
+  },
+  {
+   "id": "B15",
+   "part": "brief",
+   "kind": "keysize",
+   "where": "p. 5",
+   "topic": "Size of the stolen key file",
+   "deck_text": "A 3072-bit RSA PEM file is about 2.5 KB",
+   "deck": "2.5",
+   "unit": "kB (1,000 bytes), PKCS#8 PEM",
+   "note": "Measured on freshly generated keys; see the key size section."
+  },
+  {
+   "id": "B16",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 6",
+   "topic": "1-hour exposure",
+   "deck_text": "1 hour $17.7M",
+   "deck": "17.7",
+   "expr": "volume_day_musd/24",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "B17",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 6",
+   "topic": "4-hour exposure",
+   "deck_text": "4 hours $70.8M",
+   "deck": "70.8",
+   "expr": "volume_day_musd*4/24",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "B18",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 6",
+   "topic": "8-hour exposure",
+   "deck_text": "8 hours $141.6M",
+   "deck": "141.6",
+   "expr": "volume_day_musd*8/24",
+   "unit": "$M",
+   "note": "Copied from Ex. 16 (P02)."
+  },
+  {
+   "id": "B19",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 6",
+   "topic": "1-hour share of a day",
+   "deck_text": "4.2%",
+   "deck": "4.2",
+   "expr": "100/24",
+   "unit": "%",
+   "note": ""
+  },
+  {
+   "id": "B20",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 6",
+   "topic": "4-hour share of a day",
+   "deck_text": "16.7%",
+   "deck": "16.7",
+   "expr": "100*4/24",
+   "unit": "%",
+   "note": ""
+  },
+  {
+   "id": "B21",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 6",
+   "topic": "8-hour share of a day",
+   "deck_text": "33.3%",
+   "deck": "33.3",
+   "expr": "100*8/24",
+   "unit": "%",
+   "note": ""
+  },
+  {
+   "id": "B22",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 6",
+   "topic": "1-hour fee loss",
+   "deck_text": "≈ $44K",
+   "deck": "44",
+   "expr": "take_rate*volume_day_musd/24*1000",
+   "unit": "$K at a 0.25% take rate",
+   "note": ""
+  },
+  {
+   "id": "B23",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 6",
+   "topic": "4-hour fee loss",
+   "deck_text": "≈ $177K",
+   "deck": "177",
+   "expr": "take_rate*volume_day_musd*4/24*1000",
+   "unit": "$K",
+   "note": ""
+  },
+  {
+   "id": "B24",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 6",
+   "topic": "8-hour fee loss",
+   "deck_text": "≈ $354K",
+   "deck": "354",
+   "expr": "take_rate*volume_day_musd*8/24*1000",
+   "unit": "$K",
+   "note": ""
+  },
+  {
+   "id": "B25",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 6",
+   "topic": "24-hour fee loss",
+   "deck_text": "≈ $1.06M",
+   "deck": "1.06",
+   "expr": "take_rate*volume_day_musd",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "B26",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 6",
+   "topic": "2-hour cutover exposure",
+   "deck_text": "target ≤ 2h, budget 4h ($35.4M–$70.8M deferred volume)",
+   "deck": "35.4",
+   "expr": "volume_day_musd*2/24",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "B27",
+   "part": "brief",
+   "kind": "source",
+   "where": "p. 7",
+   "topic": "Breach cost for financial firms",
+   "deck_text": "Breach costs for financial firms average about $6.08M before any fraud (IBM, 2024)",
+   "deck": "6.08",
+   "source": "ibm",
+   "value": 6.08,
+   "quote": "",
+   "note": "IBM puts the 2024 average for financial firms at $6.08M, second highest of the 17 industries it studies."
+  },
+  {
+   "id": "C01",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "One bank's share of a day",
+   "deck_text": "about $25M ($425M ÷ 17)",
+   "deck": "25",
+   "expr": "volume_day_musd/partner_banks",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "C02",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Forged-instruction loss",
+   "deck_text": "$12.5M ... about half of that",
+   "deck": "12.5",
+   "expr": "forged_share_of_bank_day*volume_day_musd/partner_banks",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "C03",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Fees from one bank a year",
+   "deck_text": "about $22.8M a year in fees",
+   "deck": "22.8",
+   "expr": "volume_day_musd*365*take_rate/partner_banks",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "C04",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Fees from all banks a year",
+   "deck_text": "about $388M a year across 17 banks",
+   "deck": "388",
+   "expr": "volume_day_musd*365*take_rate",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "C05",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Fees from two banks a year",
+   "deck_text": "Losing two banks is roughly $45M a year",
+   "deck": "45",
+   "expr": "banks_lost*volume_day_musd*365*take_rate/partner_banks",
+   "unit": "$M",
+   "note": "The table then uses $45M, not $45.6M, in the bank rows."
+  },
+  {
+   "id": "C06",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Destructive outage",
+   "deck_text": "Destructive outage: $5M ... about $1.06M ... plus ... about $4M",
+   "deck": "5",
+   "expr": "take_rate*volume_day_musd + 4",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "C07",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Cost of Option D",
+   "deck_text": "$1.15M. The midpoint of the $0.2M–$1.5M cutover estimate, plus about $0.3M",
+   "deck": "1.15",
+   "expr": "(cutover_low_musd + cutover_high_musd)/2 + rekey_musd",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "C08",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Fraud chance, Option A",
+   "deck_text": "24% (60% key taken × 40% used within 14 months)",
+   "deck": "24",
+   "expr": "100*p_key_left*p_used_a",
+   "unit": "%",
+   "note": ""
+  },
+  {
+   "id": "C09",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Fraud chance, Option D",
+   "deck_text": "3% (60% × 5% used before the 72-hour rotation)",
+   "deck": "3",
+   "expr": "100*p_key_left*p_used_d",
+   "unit": "%",
+   "note": ""
+  },
+  {
+   "id": "C10",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Fraud line, Option A",
+   "deck_text": "$3.00M",
+   "deck": "3.00",
+   "expr": "12.5*p_key_left*p_used_a",
+   "unit": "$M, on the table's $12.5M",
+   "note": ""
+  },
+  {
+   "id": "C11",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Fraud line, Option D",
+   "deck_text": "$0.38M",
+   "deck": "0.38",
+   "expr": "12.5*p_key_left*p_used_d",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "C12",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Bank line, Option A",
+   "deck_text": "$11.25M",
+   "deck": "11.25",
+   "expr": "45*p_banks_leave_a",
+   "unit": "$M, on the table's $45M",
+   "note": ""
+  },
+  {
+   "id": "C13",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Bank line, Option D",
+   "deck_text": "$2.25M",
+   "deck": "2.25",
+   "expr": "45*p_banks_leave_d",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "C14",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Outage line, Option A",
+   "deck_text": "$0.50M",
+   "deck": "0.50",
+   "expr": "destructive_loss_musd*p_destructive_a",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "C15",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Outage line, Option D",
+   "deck_text": "$0.10M",
+   "deck": "0.10",
+   "expr": "destructive_loss_musd*p_destructive_d",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "C16",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Total, Option A",
+   "deck_text": "Total expected loss $14.75M",
+   "deck": "14.75",
+   "expr": "12.5*p_key_left*p_used_a + 45*p_banks_leave_a + destructive_loss_musd*p_destructive_a",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "C17",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Total, Option D",
+   "deck_text": "Total expected loss $3.88M",
+   "deck": "3.88",
+   "expr": "12.5*p_key_left*p_used_d + 45*p_banks_leave_d + destructive_loss_musd*p_destructive_d + 1.15",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "C18",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 6",
+   "topic": "Total, Option A, in Part V",
+   "deck_text": "roughly $14.8M of expected loss",
+   "deck": "14.8",
+   "expr": "12.5*p_key_left*p_used_a + 45*p_banks_leave_a + destructive_loss_musd*p_destructive_a",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "C19",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 6",
+   "topic": "Total, Option D, in Part V",
+   "deck_text": "about $3.9M for Option D",
+   "deck": "3.9",
+   "expr": "12.5*p_key_left*p_used_d + 45*p_banks_leave_d + destructive_loss_musd*p_destructive_d + 1.15",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "C20",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Saving from Option D",
+   "deck_text": "Option D comes out about $10.9M cheaper",
+   "deck": "10.9",
+   "expr": "14.75 - 3.875",
+   "unit": "$M",
+   "note": ""
+  },
+  {
+   "id": "C21",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Break-even scale on Option A's chances",
+   "deck_text": "$3.88M ÷ $14.75M ≈ 0.26",
+   "deck": "0.26",
+   "expr": "3.875/14.75",
+   "unit": "ratio",
+   "note": ""
+  },
+  {
+   "id": "C22",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Break-even chance of losing two banks",
+   "deck_text": "roughly a 6% chance of losing two banks",
+   "deck": "6",
+   "expr": "100*p_banks_leave_a*3.875/14.75",
+   "unit": "%",
+   "note": "25% x 0.263 is 6.6%, which rounds to 7%."
+  },
+  {
+   "id": "C23",
+   "part": "brief",
+   "kind": "number",
+   "where": "p. 9",
+   "topic": "Break-even chance of fraud",
+   "deck_text": "and a 6% chance of fraud",
+   "deck": "6",
+   "expr": "100*p_key_left*p_used_a*3.875/14.75",
+   "unit": "%",
+   "note": ""
+  }
+ ]
+}
